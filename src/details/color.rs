@@ -79,7 +79,7 @@ use core::ops::*;
 ///
 /// let output = result_working.convert::<SrgbU8>();
 ///
-/// assert_eq!(output, Color::srgb_u8(144, 206, 163));
+/// assert_eq!(output, Color::srgb_u8(144, 207, 163));
 /// ```
 ///
 /// [`LinearSrgb`]: crate::details::encodings::LinearSrgb
@@ -134,7 +134,7 @@ impl<SrcEnc: ColorEncoding> Color<SrcEnc> {
     /// # use colstodian::basic_encodings::*;
     /// # use colstodian::equals_eps::*;
     /// let grey_f32 = Color::srgb_f32(0.5, 0.5, 0.5);
-    /// let grey_u8 = Color::srgb_u8(127, 127, 127);
+    /// let grey_u8 = Color::srgb_u8(128, 128, 128);
     ///
     /// assert_eq_eps!(grey_f32.convert::<SrgbU8>(), grey_u8, 0);
     ///

@@ -17,7 +17,7 @@ fn u8_to_f32(x: u8) -> f32 {
 
 #[inline(always)]
 fn f32_to_u8(x: f32) -> u8 {
-    (x.clamp(0.0, 1.0) * 255.0) as u8
+    (x.clamp(0.0, 1.0) * 255.0).round() as u8
 }
 
 #[doc = include_str!("descriptions/srgb_u8.md")]
